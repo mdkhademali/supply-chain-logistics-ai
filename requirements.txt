@@ -10,3 +10,4 @@ pydantic
 matplotlib
 networkx
 pytest
+httpx
