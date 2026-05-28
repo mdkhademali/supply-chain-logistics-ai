@@ -1,0 +1,4 @@
+shipment_id,origin,destination,status
+1,Dhaka,Rajshahi,In Transit
+2,Khulna,Barisal,Delivered
+3,Sylhet,Dhaka,Pending
